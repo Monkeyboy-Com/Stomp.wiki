@@ -33,13 +33,14 @@ To use from a command line add the directory where you copy the executable in yo
 Download or check-out the stomp project.
 
 Run:
-`mkdir cmake-build-debug`
 
-`cd cmake-build-debug`
+mkdir cmake-build-debug
 
-`cmake .. -G "MinGW Makefiles"`
+cd cmake-build-debug
 
-`cd ..`
+cmake .. -G "MinGW Makefiles"
 
-`cmake --build .\cmake-build-debug --target stomp -- -j 4`
+cd ..
+
+cmake --build .\cmake-build-debug --target stomp -- -j 4
 
