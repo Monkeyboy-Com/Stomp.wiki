@@ -4,7 +4,9 @@ Originally written for use with a log file monitoring tool to clear log files du
 
 Stomp is written in C++. The project compiles using cmake in Windows with the MinGW toolchain and also in Linux with a standard toolchain.
 
-My favorite log monitoring/viewing program is SnakeTail http://snakenest.com/snaketail/
+My favorite log monitoring/viewing program is SnakeTail http://snakenest.com/snaketail/.
+
+Usage hint: Create a shortcut for stomp.exe with all the files you want stomped, e.g. program log, Tomcat log, etc., all on one command line.
 
 # Disclaimer
 The stomp utility is provided for free and “as is” with no guarantee or warranty expressed or implied. If you break it you own both parts.
