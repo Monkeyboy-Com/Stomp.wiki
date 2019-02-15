@@ -1,8 +1,10 @@
 Corionis "stomp" is a command-line utility that simply truncates, or clears, the contents of a file.
 
-Originally written for use with a log file monitoring tool to clear log files during software development.
+Originally written for use with a log file monitoring tool to clear log files during software development. Stomp ignore most exceptions. If a file is open by another program it may not be able to be stomped and the content will remain.
 
 Stomp is written in C++. The project compiles using cmake in Windows with the MinGW toolchain and also in Linux with a standard toolchain.
+
+My favorite log monitoring/viewing program is SnakeTail http://snakenest.com/snaketail/
 
 # Disclaimer
 The stomp utility is provided for free and “as is” with no guarantee or warranty expressed or implied. If you break it you own both parts.
