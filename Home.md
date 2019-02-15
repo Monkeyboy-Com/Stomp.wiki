@@ -14,7 +14,7 @@ The stomp utility is provided for free and “as is” with no guarantee or warr
 Port it, extend it, pass it around.
 
 # Download
-The setgo utility is a plain-text shell script.
+The stomp utility is a command line binary executable program.
 
 Download: [Windows x64, stomp.exe](https://github.com/Corionis/Stomp/blob/master/dist/windows/stomp.exe?raw=true).
 
