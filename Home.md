@@ -30,7 +30,7 @@ To use from a command line add the directory where you copy the executable in yo
 # Building
 
 ## Windows
-Download or check-out the stomp project.
+Download or check-out the Stomp project.
 
 Run:
 
@@ -43,4 +43,15 @@ cmake .. -G "MinGW Makefiles"
 cd ..
 
 cmake --build .\cmake-build-debug --target stomp -- -j 4
+
+## Linux
+Download or check-out the Stomp project.
+
+Be sure your development environment is complete.
+
+Run with your system's equivalent of apt-get for: 
+
+apt-get install build-essential manpages-dev checkinstall gcc-multilib
+
+cmake --build ./cmake-build-debug --target stomp -- -j 4
 
