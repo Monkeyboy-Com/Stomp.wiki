@@ -22,7 +22,7 @@ Download: [Debian Linux x64, stomp](https://github.com/Corionis/Stomp/blob/maste
 
 Download: [Centos x64, stomp](https://github.com/Corionis/Stomp/blob/master/dist/centos/stomp?raw=true), CentOS, RedHat, etc.
 
-There is a fun simple icon in .ico and .png formats in the art/ directory for shortcuts.
+There is a fun simple icon in .ico and .png formats in the [art/](https://github.com/Corionis/Stomp/blob/master/art) directory for shortcuts.
 
 # Installation
 To use from a command line add the directory where you copy the executable in your PATH environment variable.
