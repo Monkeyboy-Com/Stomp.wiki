@@ -16,9 +16,11 @@ Port it, extend it, pass it around.
 # Download
 The setgo utility is a plain-text shell script.
 
-Download: [Windows x64, stomp.exe](https://github.com/Corionis/Stomp/blob/master/stomp.exe?raw=true).
+Download: [Windows x64, stomp.exe](https://github.com/Corionis/Stomp/blob/master/dist/windows/stomp.exe?raw=true).
 
-Download: [Debian Linux x64, stomp](https://github.com/Corionis/Stomp/blob/master/stomp?raw=true), Linux Mint, Ubuntu, etc.
+Download: [Debian Linux x64, stomp](https://github.com/Corionis/Stomp/blob/master/dist/debian/stomp?raw=true), Linux Mint, Ubuntu, etc.
+
+Download: [Centos x64, stomp](https://github.com/Corionis/Stomp/blob/master/dist/centos/stomp?raw=true), CentOS, RedHat, etc.
 
 # Installation
 To use from a command line add the directory where you copy the executable in your PATH environment variable.
