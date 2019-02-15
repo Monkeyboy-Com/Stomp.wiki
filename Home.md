@@ -40,24 +40,30 @@ Download or check-out the Stomp project.
 
 Run:
 
-mkdir cmake-build-debug
+    mkdir cmake-build-debug
 
-cd cmake-build-debug
+    cd cmake-build-debug
 
-cmake .. -G "MinGW Makefiles"
+    cmake .. -G "MinGW Makefiles"
 
-cd ..
+    cd ..
 
-cmake --build .\cmake-build-debug --target stomp -- -j 4
+    cmake --build .\cmake-build-debug --target stomp -- -j 4
 
 ## Linux
 Download or check-out the Stomp project.
 
 Be sure your development environment is complete.
 
-Run with your system's equivalent of apt-get for: 
+### Debian
 
-apt-get install build-essential manpages-dev checkinstall gcc-multilib
+    apt-get install build-essential manpages-dev checkinstall gcc-multilib
 
-cmake --build ./cmake-build-debug --target stomp -- -j 4
+    cmake --build ./cmake-build-debug --target stomp -- -j 4
+
+### CentOS
+
+    yum install libstdc++-static
+
+    cmake --build ./cmake-build-debug --target stomp -- -j 2
 
