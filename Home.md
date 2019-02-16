@@ -59,7 +59,7 @@ Be sure your development environment is complete.
 
 ### Debian
 
-    apt-get install build-essential manpages-dev checkinstall gcc-multilib
+    apt-get install build-essential manpages-dev gcc-multilib checkinstall
 
     cmake --build ./cmake-build-debug --target stomp -- -j 4
 
