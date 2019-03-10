@@ -28,10 +28,10 @@ There is a fun simple icon in .ico and .png formats in the [art/ directory](http
 To use from a command line add the directory where you copy the executable in your PATH environment variable.
 
 # Usage
-    stomp [-q] file1 file2 ...
+    stomp [-d][-q] file1 file2 ...
 
     Options:
-    -d    Delete the file instead of truncating
+    -d    Delete the file(s) instead of truncating
     -q    Quiet, do not output anything
 
     If a path or filename contains spaces enclose it in double-quotes.
