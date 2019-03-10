@@ -31,6 +31,7 @@ To use from a command line add the directory where you copy the executable in yo
     stomp [-q] file1 file2 ...
 
     Options:
+    -d    Delete the file instead of truncating
     -q    Quiet, do not output anything
 
     If a path or filename contains spaces enclose it in double-quotes.
