@@ -1,4 +1,4 @@
-Corionis "stomp" is a command-line utility that simply truncates, or clears, the contents of a file.
+Monkeyboy-Com "stomp" is a command-line utility that simply truncates, or clears, the contents of a file.
 
 Originally written for use with a log file monitoring tool to clear log files during software development. Stomp ignores most exceptions. If a file is open by another program it may not be able to be stomped and the content will remain.
 
@@ -16,13 +16,13 @@ Port it, extend it, pass it around.
 # Download
 The stomp utility is a command line binary executable program.
 
-Download: [Windows x64, stomp.exe](https://github.com/Corionis/Stomp/blob/master/dist/windows/stomp.exe?raw=true).
+Download: [Windows x64, stomp.exe](https://github.com/Monkeyboy-Com/Stomp/blob/master/dist/windows/stomp.exe?raw=true).
 
-Download: [Debian Linux x64, stomp](https://github.com/Corionis/Stomp/blob/master/dist/debian/stomp?raw=true), Linux Mint, Ubuntu, etc.
+Download: [Debian Linux x64, stomp](https://github.com/Monkeyboy-Com/Stomp/blob/master/dist/debian/stomp?raw=true), Linux Mint, Ubuntu, etc.
 
-Download: [Centos x64, stomp](https://github.com/Corionis/Stomp/blob/master/dist/centos/stomp?raw=true), CentOS, RedHat, etc.
+Download: [Centos x64, stomp](https://github.com/Monkeyboy-Com/Stomp/blob/master/dist/centos/stomp?raw=true), CentOS, RedHat, etc.
 
-There is a fun simple icon in .ico and .png formats in the [art/ directory](https://github.com/Corionis/Stomp/blob/master/art) for shortcuts.
+There is a fun simple icon in .ico and .png formats in the [art/ directory](https://github.com/Monkeyboy-Com/Stomp/blob/master/art) for shortcuts.
 
 # Installation
 To use from a command line add the directory where you copy the executable in your PATH environment variable.
